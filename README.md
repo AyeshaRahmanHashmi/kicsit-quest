@@ -37,6 +37,3 @@ Set `hard_catch` and `penalty` per difficulty in `DIFFICULTIES` to change the ru
 - `items.py` - the 5 items and random spawning on reachable walkable tiles
 - `ui.py` - buttons, animated menu, HUD, help and win/lose screens
 
-## Note on VPython
-VPython opens its own browser-based 3D window and cannot be embedded in a pygame
-window, so the 3D look (raised roofs, front walls, drop shadows) is drawn in pygame.
